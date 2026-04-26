@@ -1,0 +1,11 @@
+{
+  "plugins": ["react", "import", "jsx-a11y", "vitest"],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "error"
+  },
+  "rules": {
+    "react-in-jsx-scope": "off"
+  },
+  "ignorePatterns": [".output/**", "node_modules/**", "routeTree.gen.ts", "convex/_generated/**"]
+}
